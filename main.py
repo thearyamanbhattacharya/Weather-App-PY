@@ -25,7 +25,7 @@ print(f"Temperature: {temp}°C")
 print(f"Wind: {wind} km/h")
 print(f"Humidity: {humidity} %")
 print("-" * 30)
-
+#hello weather
 #text to speech
 text_to_speak = f"The current weather in {city} is {condition} with a temperature of {temp} degrees Celsius.The wind is running at :{wind} km/h and the humidity is {humidity} %"
 engine.say(text_to_speak)
